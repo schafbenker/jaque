@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Oi, eu sou a Jaque</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#26143f;--soft:#655779;--line:#e6def0;--top:#6a2bb8;--btn:#6a2bb8}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#170b2a;--ink:#f5eeff;--soft:#c3b3dc;--line:#3c2860;--top:#4d2090;--btn:#8450da}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.45 Outfit,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,p{margin:0}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid #f0437f;outline-offset:3px}
+header{background:var(--top);color:#fff;text-align:center;padding-bottom:28px;overflow:hidden}
+.tag{display:block;width:100%;height:208px;overflow:visible}
+h1{font-size:clamp(30px,8.6vw,40px);line-height:1.08;font-weight:700;padding:6px 18px 0}
+header p{padding:8px 24px 0;font-size:18px}
+main{max-width:560px;margin:auto;padding:6px 18px 36px}
+.c{padding:18px 0;border-bottom:1px solid var(--line)}
+.c>div:first-child{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 12px}
+h2{font-size:21px;font-weight:600}
+.n{color:var(--soft);font-size:18px;white-space:nowrap}
+.b{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.b a,.go{display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;border-radius:999px;font-weight:600;background:var(--btn);color:#fff}
+.b a+a{background:#12753c}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.e{padding-top:20px}
+.e p{color:var(--soft)}
+#map{height:280px;margin:12px 0;border-radius:20px;overflow:hidden;background:var(--line);z-index:0}
+.go{background:none;color:var(--ink);border:2px solid var(--line)}
+</style>
+</head>
+<body>
+<header>
+<svg class="tag" viewBox="0 0 400 208" preserveAspectRatio="xMidYMin meet" role="img" aria-label="Medalha com o nome Jaque pendurada em uma coleira rosa">
+<defs><linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#c9bcd9"/></linearGradient></defs>
+<path d="M-900 0H1300V26H-900z" fill="#f0437f"/><path d="M-900 26H1300V34H-900z" fill="#b32459"/>
+<path d="M-900 13H1300" stroke="#ffb3cc" stroke-width="2" stroke-dasharray="10 7"/>
+<circle cx="200" cy="46" r="15" fill="none" stroke="#e0d8ea" stroke-width="6"/>
+<circle cx="206" cy="133" r="70" fill="#2a0d52" opacity=".4"/>
+<circle cx="200" cy="127" r="70" fill="url(#m)"/>
+<circle cx="200" cy="127" r="61" fill="none" stroke="#a08fb8" stroke-width="2"/>
+<g fill="#45207a"><ellipse cx="200" cy="107" rx="13" ry="10"/><ellipse cx="181" cy="96" rx="5" ry="7"/><ellipse cx="193" cy="86" rx="5" ry="7.5"/><ellipse cx="207" cy="86" rx="5" ry="7.5"/><ellipse cx="219" cy="96" rx="5" ry="7"/></g>
+<text x="200" y="154" text-anchor="middle" font-family="Outfit,system-ui,sans-serif" font-weight="700" font-size="34" fill="#45207a">Jaque</text>
+</svg>
+<h1>Oi, eu sou a Jaque e&nbsp;estou perdida</h1>
+<p>Fale com um dos meus donos:</p>
+</header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="t" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 2a12 12 0 0 0 5.5 5.5l2-2.5 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="w" viewBox="0 0 24 24"><path d="M4 5h16v11H11l-5 4v-4H4z"/></symbol>
+<symbol id="p" viewBox="0 0 24 24"><path d="M12 21s7-6.5 7-11.5a7 7 0 0 0-14 0C5 14.5 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+</svg>
+<main>
+<div class="c"><div><h2>Raffaela</h2><span class="n">+55 21 97598-4697</span></div>
+<div class="b"><a href="tel:+5521975984697" aria-label="Ligar para Raffaela"><svg class="i"><use href="#t"/></svg>Ligar</a><a href="https://wa.me/5521975984697" aria-label="WhatsApp da Raffaela"><svg class="i"><use href="#w"/></svg>WhatsApp</a></div></div>
+<div class="c"><div><h2>Claudio</h2><span class="n">+55 21 97410-2990</span></div>
+<div class="b"><a href="tel:+5521974102990" aria-label="Ligar para Claudio"><svg class="i"><use href="#t"/></svg>Ligar</a><a href="https://wa.me/5521974102990" aria-label="WhatsApp do Claudio"><svg class="i"><use href="#w"/></svg>WhatsApp</a></div></div>
+<div class="c"><div><h2>Giovanni</h2><span class="n">+55 21 97628-8226</span></div>
+<div class="b"><a href="tel:+5521976288226" aria-label="Ligar para Giovanni"><svg class="i"><use href="#t"/></svg>Ligar</a><a href="https://wa.me/5521976288226" aria-label="WhatsApp do Giovanni"><svg class="i"><use href="#w"/></svg>WhatsApp</a></div></div>
+<div class="c"><div><h2>Nicole</h2><span class="n">+55 21 98983-9773</span></div>
+<div class="b"><a href="tel:+5521989839773" aria-label="Ligar para Nicole"><svg class="i"><use href="#t"/></svg>Ligar</a><a href="https://wa.me/5521989839773" aria-label="WhatsApp da Nicole"><svg class="i"><use href="#w"/></svg>WhatsApp</a></div></div>
+<div class="e"><h2>Moro por aqui</h2><p>Barra da Tijuca, Rio de Janeiro</p>
+<div id="map" role="img" aria-label="Mapa com um círculo na área onde a Jaque mora"></div>
+<a class="go" href="https://www.google.com/maps/@-22.995,-43.404,16z"><svg class="i"><use href="#p"/></svg>Abrir mapa da região</a></div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+if (window.L) {
+  const c = [-22.99505, -43.4045];
+  const m = L.map('map', {dragging: !L.Browser.mobile, scrollWheelZoom: false}).setView(c, 16);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(m);
+  L.circle(c, {radius: 250, color: '#d6246a', weight: 3, fillOpacity: .22}).addTo(m);
+} else {
+  document.getElementById('map').style.display = 'none';
+}
+</script>
+</body>
+</html>
